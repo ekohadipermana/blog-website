@@ -3,7 +3,54 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
+    <title>My Personal Blog</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Georgia&family=Poppins:wght@500;600&display=swap"
+      rel="stylesheet"
+    />
   </head>
-  <body></body>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <h1 class="site-title">Thoughts and Stories by Eko</h1>
+        <nav>
+          <a href="index.html">Home</a>
+          <a href="blog.html">Blog</a>
+          <a href="about.html">About</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="home section">
+      <div class="container text-center">
+        <p class="intro">Welcome to my personal space</p>
+      </div>
+
+      <div class="blog-preview container">
+        <article class="post-card">
+          <h2><a href="post.html">How I Started Coding</a></h2>
+          <p class="meta">August 7, 2025 • 3 min read</p>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Aperiam,
+            voluptas.
+          </p>
+        </article>
+
+        <article class="post-card">
+          <h2><a href="post.html">The Power of Daily Writing</a></h2>
+          <p class="meta">August 6, 2025 • 2 min read</p>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Iste,
+            alias?
+          </p>
+        </article>
+      </div>
+    </main>
+
+    <footer class="site-footer section text-center" id="contact">
+      <p>&copy; 2025 Eko’s Blog • Email: ekoblog@example.com</p>
+    </footer>
+  </body>
 </html>
