@@ -46,3 +46,13 @@ body {
     font-weight: bold;
 }
 
+.site-header nav a:hover {
+    text-decoration: underline;
+}
+
+/* intro  */
+.intro {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+}
+
